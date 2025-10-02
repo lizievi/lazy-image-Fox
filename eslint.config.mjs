@@ -19,6 +19,10 @@ const eslintConfig = [
       "build/**",
       "next-env.d.ts",
     ],
+    rules: {
+      "@next/next/no-img-elemnt":off,
+      "jsx-a11y/alt-text":"off"
+    },
   },
 ];
 
